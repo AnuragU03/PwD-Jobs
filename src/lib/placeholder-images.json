@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "inclusive-workplace",
+      "description": "An abstract image representing an inclusive and modern workplace.",
+      "imageUrl": "https://picsum.photos/seed/inclusive/800/600",
+      "imageHint": "inclusive workplace"
+    }
+  ]
+}
